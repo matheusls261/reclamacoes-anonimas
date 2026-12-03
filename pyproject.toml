@@ -1,0 +1,11 @@
+[project]
+name = "reclamacoes-anonimas"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.142.2",
+    "sqlmodel>=0.0.37",
+    "uvicorn>=0.54.0",
+]
